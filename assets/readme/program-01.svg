@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="126" viewBox="0 0 320 126" role="img" aria-label="Program 01: WEB APPLICATIONS">
+<defs>
+<linearGradient id="base" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#b0dc1a"/><stop offset=".45" stop-color="#639b04"/><stop offset="1" stop-color="#315d00"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="pill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdec"/><stop offset="1" stop-color="#eaff94"/></linearGradient>
+</defs>
+<rect x="2" y="2" width="316" height="122" rx="19" fill="url(#base)" stroke="#eaff94" stroke-width="2"/>
+<rect x="6" y="6" width="308" height="114" rx="15" fill="none" stroke="#fff" stroke-opacity=".30"/>
+<path d="M8 31Q8 7 32 7H287Q312 7 312 31Q216 61 8 31Z" fill="url(#shine)" opacity=".48"/>
+<circle cx="306" cy="17" r="60" fill="#fff" opacity=".08"/>
+<rect x="14" y="15" width="44" height="34" rx="10" fill="url(#pill)" stroke="#fff" stroke-opacity=".75"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="38" font-size="20" font-weight="900" text-anchor="middle" fill="#315d00">01</text>
+<text x="69" y="30" font-size="10" letter-spacing="1.6" font-weight="700" fill="#fffde7">PRACTICAL</text>
+<text x="14" y="73" font-size="19" font-weight="900" fill="#fff" letter-spacing="-.35">WEB APPLICATIONS</text>
+<text x="14" y="94" font-size="13" fill="#fffde9">Simple ASP.NET web app</text>
+<rect x="264" y="42" width="44" height="46" rx="10" fill="#fff" opacity=".17"/>
+<g transform="translate(268 47) scale(.85)" fill="none" stroke="#fffbe0" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="3" width="42" height="32" rx="5"/><path d="M0 12H42M7 8h1m5 0h1m5 0h1M17 18l15 8-8 2-3 8Z"/></g>
+<path d="M16 109H303" stroke="#eaff94" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+</g>
+</svg>
