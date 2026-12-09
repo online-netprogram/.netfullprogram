@@ -12,7 +12,7 @@ namespace StudentXMLApp
 
         protected void Page_Load(object sender, EventArgs e)
         {
-            xmlPath = Server.MapPath("~/App_Data/students.xml");
+            xmlPath = Server.MapPath("~/students.xml");
 
             if (!IsPostBack)
             {
@@ -60,8 +60,7 @@ namespace StudentXMLApp
                 return;
             }
 
-            int age;
-            if (!int.TryParse(ageText, out age))
+            if (!int.TryParse(ageText, out int age))
             {
                 Label1.Text = "Age must be a number.";
                 return;

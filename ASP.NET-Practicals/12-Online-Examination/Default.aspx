@@ -1,5 +1,5 @@
 <%@ Page Language="C#" AutoEventWireup="true"
-    CodeFile="Default.aspx.cs"
+    CodeBehind="Default.aspx.cs"
     Inherits="OnlineExamApp._Default" %>
 
 <!DOCTYPE html>

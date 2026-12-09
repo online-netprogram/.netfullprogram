@@ -1,5 +1,5 @@
 <%@ Page Language="C#" AutoEventWireup="true"
-    CodeFile="Default.aspx.cs"
+    CodeBehind="Default.aspx.cs"
     Inherits="WebApplication_ListControls._Default" %>
 
 <!DOCTYPE html>
@@ -67,7 +67,7 @@
 
             <asp:Button ID="btnShowFruits" runat="server"
                 Text="Show Fruits"
-                CausesValidation="false" OnClick="btnShowFruits_Click" />
+                OnClick="btnShowFruits_Click" />
 
             <br />
 
@@ -93,7 +93,7 @@
 
             <asp:Button ID="btnShowHobbies" runat="server"
                 Text="Show Hobbies"
-                CausesValidation="false" OnClick="btnShowHobbies_Click" />
+                OnClick="btnShowHobbies_Click" />
 
             <br />
 
@@ -118,7 +118,7 @@
 
             <asp:Button ID="btnShowGender" runat="server"
                 Text="Show Gender"
-                CausesValidation="false" OnClick="btnShowGender_Click" />
+                OnClick="btnShowGender_Click" />
 
             <br />
 

@@ -1,5 +1,5 @@
 <%@ Page Language="C#" AutoEventWireup="true"
-    CodeFile="Default.aspx.cs"
+    CodeBehind="Default.aspx.cs"
     Inherits="StudentXMLApp._Default" %>
 
 <!DOCTYPE html>

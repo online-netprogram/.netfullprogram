@@ -36,7 +36,7 @@ namespace OnlineExamApp
                     "Central Process Unit",
                     "Central Processing Unit",
                     "Computer Personal Unit",
-                    "Central Processor Unit"
+                    "Cental Processor Unit"
                 },
 
                 CorrectAnswerIndex = 1
@@ -58,18 +58,18 @@ namespace OnlineExamApp
 
         private int CurrentQuestionIndex
         {
-            get { return ViewState["CurrentQuestionIndex"] != null ?
-                (int)ViewState["CurrentQuestionIndex"] : 0; }
+            get => ViewState["CurrentQuestionIndex"] != null ?
+                (int)ViewState["CurrentQuestionIndex"] : 0;
 
-            set { ViewState["CurrentQuestionIndex"] = value; }
+            set => ViewState["CurrentQuestionIndex"] = value;
         }
 
         private int Score
         {
-            get { return ViewState["Score"] != null ?
-                (int)ViewState["Score"] : 0; }
+            get => ViewState["Score"] != null ?
+                (int)ViewState["Score"] : 0;
 
-            set { ViewState["Score"] = value; }
+            set => ViewState["Score"] = value;
         }
 
         protected void Page_Load(object sender, EventArgs e)
@@ -90,7 +90,7 @@ namespace OnlineExamApp
                 var question = Questions[CurrentQuestionIndex];
 
                 lblQuestion.Text =
-                    "Q" + (CurrentQuestionIndex + 1) + ": " + (question.Text);
+                    $"Q{CurrentQuestionIndex + 1}: {question.Text}";
 
                 rblOptions.DataSource = question.Options;
                 rblOptions.DataBind();
@@ -108,8 +108,7 @@ namespace OnlineExamApp
                 lblResult.ForeColor = System.Drawing.Color.Green;
 
                 lblResult.Text =
-                    "Examination completed! Your score is " +
-                    (Score) + " out of " + (Questions.Count) + ".";
+                    $"Examination completed! Your score is {Score} out of {Questions.Count}.";
             }
         }
 
@@ -128,9 +127,7 @@ namespace OnlineExamApp
 
             if (rblOptions.SelectedIndex ==
                 question.CorrectAnswerIndex)
-            {
                 Score++;
-            }
 
             CurrentQuestionIndex++;
 

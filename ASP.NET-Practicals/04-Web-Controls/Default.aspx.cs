@@ -21,8 +21,8 @@ namespace Web_application_using_web_controls
                 string name = txtName.Text;
                 string email = txtEmail.Text;
                 string age = txtAge.Text;
-                string gender = (rblGender.SelectedItem != null ? rblGender.SelectedItem.Text : "");
-                string country = (ddlCountry.SelectedItem != null ? ddlCountry.SelectedItem.Text : "");
+                string gender = rblGender.SelectedItem?.Text ?? "";
+                string country = ddlCountry.SelectedItem?.Text ?? "";
 
                 // Get selected hobbies
                 string hobbies = "";
@@ -37,13 +37,13 @@ namespace Web_application_using_web_controls
                     hobbies = "None";
 
                 lblResult.Text =
-                    "<b>Registration Successful!</b><br/>" +
-                    "Name: " + (name) + " <br/>" +
-                    "Email: " + (email) + " <br/>" +
-                    "Age: " + (age) + " <br/>" +
-                    "Gender: " + (gender) + " <br/>" +
-                    "Country: " + (country) + " <br/>" +
-                    "Hobbies: " + (hobbies);
+                    $"<b>Registration Successful!</b><br/>" +
+                    $"Name: {name} <br/>" +
+                    $"Email: {email} <br/>" +
+                    $"Age: {age} <br/>" +
+                    $"Gender: {gender} <br/>" +
+                    $"Country: {country} <br/>" +
+                    $"Hobbies: {hobbies}";
             }
         }
     }

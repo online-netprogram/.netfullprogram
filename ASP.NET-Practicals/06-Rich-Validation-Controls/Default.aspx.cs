@@ -15,11 +15,11 @@ namespace WebApp_Rich
             {
                 string name = txtName.Text;
                 string email = txtEmail.Text;
-                string gender = (rblGender.SelectedItem != null ? rblGender.SelectedItem.Text : "");
+                string gender = rblGender.SelectedItem?.Text ?? "";
 
                 lblResult.Text =
-                    "Registration Successful!<br/>" +
-                    "Name: " + (name) + "<br/>Email: " + (email) + "<br/>Gender: " + (gender);
+                    $"Registration Successful!<br/>" +
+                    $"Name: {name}<br/>Email: {email}<br/>Gender: {gender}";
             }
         }
     }
