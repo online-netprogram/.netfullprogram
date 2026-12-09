@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="asp.net%20practical%20coding.pdf"><img src="assets/readme/open-pdf.svg" alt="Open Original PDF — 39 pages" width="420" /></a>
+  <a href="https://chatgpt.com/share/6b196b1f-9398-83e8-8c90-cd9728346295"><img src="assets/readme/open-chatgpt.svg" alt="Open ChatGPT Practical Guide" width="420" /></a>
+</p>
+
 <div align="center">
 
 ![ASP.NET Practical Program Gallery — Created by Mani](assets/readme/hero.svg)
