@@ -6,8 +6,8 @@
   <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#f8ffd8" opacity=".15"/></pattern>
   <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#1e3100" flood-opacity=".36"/></filter>
 </defs>
-<rect width="960" height="300" rx="22" fill="url(#bg)"/>
-<rect width="960" height="300" rx="22" fill="url(#dots)"/>
+<path d="M0 0H960V278Q960 300 938 300H22Q0 300 0 278Z" fill="url(#bg)"/>
+<rect width="960" height="300" fill="url(#dots)"/>
 <path d="M0 232Q120 187 244 244T490 257T735 234T960 231V300H0Z" fill="#f8a10c"/>
 <path d="M0 276Q170 239 338 284T654 277T960 268V300H0Z" fill="#fff4d4"/>
 <g transform="translate(30 111) rotate(-9 72 65)" filter="url(#shadow)">
